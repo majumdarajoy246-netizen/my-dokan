@@ -1,5 +1,6 @@
 <!doctype html><html lang="bn"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="manifest" href="manifest.json"><meta name="theme-color" content="#0c352a"><link rel="icon" href="icon-192.png">
 <title>দোকান স্টক</title>
 <meta name="claude:search" content="A Bengali inventory and stock app for a mobile and gadget shop. Manage categories, companies and products, record daily sales by product code, restock, follow today’s low-stock list, and back up data.">
 <link href="https://fonts.googleapis.com/css2?family=Tiro+Bangla&family=Hind+Siliguri:wght@400;600&display=swap" rel="stylesheet">
@@ -141,4 +142,4 @@ let y=null;$('grab').onpointerdown=e=>{y=e.clientY;$('grab').setPointerCapture(e
 $('ov').onclick=e=>{if(e.target===$('ov'))close()};
 document.addEventListener('visibilitychange',()=>{if(!document.hidden&&!$('ov').className)render()});
 render(true);start();window.claude&&window.claude.use('downloads').then(d=>dl=d);
-</script></body></html>
+</script><script>if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{})</script></body></html>
